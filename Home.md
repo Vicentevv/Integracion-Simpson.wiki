@@ -241,3 +241,6 @@ El margen de error en la Integral 6 es de: 0.0882396666666666
 val error7: Double = 0.1312686666666666
 
 El margen de error en la Integral 7 es de: 0.1312686666666666
+
+***
+***
