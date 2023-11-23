@@ -253,6 +253,3 @@ El margen de error en la Integral 7 es de: 0.1312686666666666
 ***
 ***
 
-***
-
-***
