@@ -44,7 +44,8 @@ Para calcular el error, debes elaborar una función que haga el cálculo respect
 
 ***
 ***
-**Codigo en Scala**
+
+**Codigo en Scala:**
 
 // 1.-
 
