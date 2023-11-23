@@ -45,6 +45,13 @@ Para calcular el error, debes elaborar una función que haga el cálculo respect
 ***
 ***
 
+Procedimiento Simpson:
+
+![Imagen de WhatsApp 2023-11-23 a las 00 34 58_6ced8889](https://github.com/Vicentevv/Integracion-Simpson/assets/116390036/82344665-721b-4064-b26a-fc2d922528f8)
+
+***
+***
+
 **Codigo en Scala:**
 
 // 1.-
@@ -244,4 +251,8 @@ val error7: Double = 0.1312686666666666
 El margen de error en la Integral 7 es de: 0.1312686666666666
 
 ***
+***
+
+***
+
 ***
